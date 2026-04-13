@@ -1,0 +1,6 @@
+.env
+.vscode/
+Temps/
+node_modules/
+Presentation_Client.odt
+TodoList.txt
